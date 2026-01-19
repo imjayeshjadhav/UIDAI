@@ -1,0 +1,40 @@
+Problem Statement: Unlocking Societal Trends in Aadhaar Enrolment and Updates
+
+Identify meaningful patterns, trends, anomalies, or predictive indicators and translate them into clear insights or solution frameworks that can support informed decision-making and system improvements.
+
+
+different datasets are 
+date	    state	        district	        pincode	age_0_5	age_5_17	age_18_greater
+02/03/2025	Meghalaya	    East Khasi Hills	793121	11	    61	        37
+09/03/2025	Karnataka	    Bengaluru Urban	    560043	14	    33	        39
+09/03/2025	Uttar Pradesh	Kanpur Nagar	    208001	29	    82	        12
+09/03/2025	Uttar Pradesh	Aligarh	            202133	62	    29	        15
+09/03/2025	Karnataka	    Bengaluru Urban	    560016	14	    16	        21
+09/03/2025	Bihar	        Sitamarhi	        843331	20	    49	        12
+09/03/2025	Bihar	        Sitamarhi	        843330	23	    24	        42
+09/03/2025	Uttar Pradesh	Bahraich	        271865	26	    60	        14
+
+this is aadhar enrolment dataset
+
+date	    state	    district	pincode	demo_age_5_17	demo_age_17_
+19/09/2025	Maharashtra	Satara	    415517	0	                2
+19/09/2025	Maharashtra	Satara	    415518	0	                2
+19/09/2025	Maharashtra	Satara	    415520	0	                3
+19/09/2025	Maharashtra	Satara	    415539	1	                5
+19/09/2025	Maharashtra	Sindhudurg	416510	4	                37
+19/09/2025	Maharashtra	Sindhudurg	416514	0	                2
+19/09/2025	Maharashtra	Sindhudurg	416523	0	                1
+
+this is demographic of aadhar
+
+date	        state	     district	    pincode	        bio_age_5_17	bio_age_17_
+08/12/2025	Uttar Pradesh	Moradabad	    244411	            4	            2
+08/12/2025	Uttar Pradesh	Moradabad	    244601	            14	            19
+08/12/2025	Uttar Pradesh	Muzaffarnagar	251002	            22	            37
+08/12/2025	Uttar Pradesh	Muzaffarnagar	251202	            4	            4
+08/12/2025	Uttar Pradesh	Muzaffarnagar	251319	            4	            7
+08/12/2025	Uttar Pradesh	Pilibhit	    262001	            116	            94
+08/12/2025	Uttar Pradesh	Pilibhit	    262121	            13	            15
+08/12/2025	Uttar Pradesh	Pilibhit	    262124	            6	            9
+this is biometric of aadhar 
+

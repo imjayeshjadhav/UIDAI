@@ -1,0 +1,39 @@
+
+            PINCODE ANALYSIS REPORT: 400708
+            ==================================================
+            
+            Basic Information:
+            • District: Thane
+            • Risk Level: Critical
+            • Problem Type: All-Age Failure
+            • Risk Score: 0.62
+            
+            Statistics:
+            • Total Updates: 11001
+            • Daily Average: 154.95
+            • Standard Deviation: 374.79
+            • Child Updates: 4319
+            • Adult Updates: 6682
+            • Child Ratio: 39.3%
+            • Update Frequency: 1.00
+            • Days Active: 71
+            
+            Date Range:
+            • First Record: 2025-03-01 00:00:00
+            • Last Record: 2025-12-28 00:00:00
+            • Duration: 302 days
+            
+            Time Series Summary:
+            • Records: 71
+            • Average Daily Updates: 154.95
+            • Peak Day: 2025-07-01
+            • Peak Value: 1795
+            
+            Pattern Analysis:
+            • Most Active Day of Week: 1
+            • Monthly Trend: {3: 1406.0, 4: 1328.0, 5: 1398.0, 6: 1541.0, 7: 1795.0, 9: 1057.0, 10: 558.1666666666666, 11: 950.0, 12: 968.0}
+            
+            Recommendations:
+            • Priority: CRITICAL
+            • Immediate Actions Needed: YES
+            

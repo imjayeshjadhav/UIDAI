@@ -1,0 +1,39 @@
+
+            PINCODE ANALYSIS REPORT: 421301
+            ==================================================
+            
+            Basic Information:
+            • District: Thane
+            • Risk Level: Critical
+            • Problem Type: All-Age Failure
+            • Risk Score: 2.96
+            
+            Statistics:
+            • Total Updates: 37673
+            • Daily Average: 482.99
+            • Standard Deviation: 907.20
+            • Child Updates: 15658
+            • Adult Updates: 22015
+            • Child Ratio: 41.6%
+            • Update Frequency: 1.00
+            • Days Active: 78
+            
+            Date Range:
+            • First Record: 2025-03-01 00:00:00
+            • Last Record: 2025-12-29 00:00:00
+            • Duration: 303 days
+            
+            Time Series Summary:
+            • Records: 78
+            • Average Daily Updates: 482.99
+            • Peak Day: 2025-07-01
+            • Peak Value: 4955
+            
+            Pattern Analysis:
+            • Most Active Day of Week: 1
+            • Monthly Trend: {3: 2911.0, 4: 3462.0, 5: 3832.0, 6: 4023.0, 7: 4955.0, 9: 4093.0, 10: 3841.0, 11: 5778.0, 12: 4778.0}
+            
+            Recommendations:
+            • Priority: CRITICAL
+            • Immediate Actions Needed: YES
+            

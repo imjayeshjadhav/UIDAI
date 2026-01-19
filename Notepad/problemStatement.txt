@@ -1,0 +1,35 @@
+Problem Statement:
+
+Biometric update data shows very large differences between regions. 
+In some areas, people have to update their fingerprints, iris, or face many times, 
+while in other areas updates are rarely needed. This means biometric capture 
+is failing frequently in certain places due to factors like 
+manual labor, old age, climate, skin condition, poor-quality machines, or untrained operators. 
+Because of this, citizens are forced to visit Aadhaar centers again and again, wasting time, money, and effort. 
+These repeated failures reduce trust in the system and make Aadhaar services stressful instead of helpful. 
+There is no data-based system to identify such problem areas early and fix them before citizens suffer.
+
+Solution:
+
+We will use Aadhaar biometric update data to find “problem areas” where failures happen again and again.
+First, we will analyze data by state, district, and pincode to see where biometric updates are very high.
+High numbers mean people’s biometrics are not working properly.
+
+We will mark these places as “high-risk biometric zones.”
+    Then, based on the pattern in data:
+    If adults update often → labor or skin damage issue
+    If elderly update often → aging issue
+    If children update often → poor capture quality
+
+For each type of problem area, we suggest simple fixes:
+    Use face or iris more than fingerprint
+    Send better machines and trained staff
+    Arrange special update camps for workers and elderly
+    Improve capture quality at centers
+
+We will also build an alert system:
+    If biometric updates suddenly increase in any area, the system warns officials early.
+
+One Liner:
+We use data to find where biometrics fail, understand why they fail, and fix the system 
+in those places before people are forced to suffer again and again.

@@ -1,0 +1,39 @@
+For 4 days
+
+Scrum meeting: 10:30 - 10:45 PM : Here we will discuss about what you have done in last 24 hours and what you are going to do in coming 24 hours 
+    Serious discussion will be there and each member will only get 3 minutes to cover this (I'll be maintaining the records of everyone)
+    as it shows the gradual development of the project 
+
+As i'll be serious at these moments I'm expecting same from you all, and sometimes(many times) I'll be harsh on you all. and i dont care about
+humbleness at this moment (for the project timestamp only)
+
+Roles:
+Jayesh Jadhav: Maintaining all reports and insights for requirement of machine learning algorithms (what data machine learner is expecting)
+Rahul Atkare: Data analyst lead (will gather all information done by other members and explain it to me for furthure report formation)
+Sujal Khadelwal, Rushi Kedar, Akash Bhuyan: Both technical and non-technical work (helping the entire team in research, ideation, and data analysis)
+    These 3 will be backbone of the entire project 
+
+Your Responsibility?
+    1. Involve in the project as much as possible (At the end of the project, you may feel we can do major contribution in this field)
+    2. Deadlines are not flexible. If you are stuck, speak early- not at the last minute. silence is more dangerous than mistakes.
+    3. Don't be statisfied throughout the project. Eagerness to improve project is too too important
+
+Why most of the teams fails (personal experience)
+    1. Group is divided into mini-groups and quality of decision becomes duality of decisions. So all decision will be taken without any debates.
+    2. No proper research or documentation focusing heavily on prototype rather than finding actual users and requirements.
+    3. Ignores short details and focusing on common ideas (let me tell you one small bug identification can lead to internships and placements)
+
+My problems:
+    1. When i text something, and post it on the group, I need your reactions on that message for acknowledgement. If it doesn't happens i get frustated too early
+
+What i'll promise you:
+    1. If you work with the flow, you may feel i've literally done industry level project (which is more experienced than any college project)
+    2. At the end of the hackathon, you can lead the any team towards success...
+
+These are just initial plannings, the project related planning and roles can be changed gradually...
+This may feel a bit motivation, but trust me you will do great by following these... 
+
+Thanks and Regards,
+Jayesh Jadhav
+
+
